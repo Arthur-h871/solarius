@@ -35,8 +35,9 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **Comerciantes Illumar continuam vendendo graça por dízimo.**
 - **Pactos como contrato**: o jogador assina um pergaminho (de Sith) e paga o preço. Não precisa de comerciante.
 
-### Essência de fé e vida (decidido testar)
-- O Arthur lembra de a essência de fé já ter sido a vida do jogador. Decisão: **unificar e testar**: Lumi não tem barra de vida, só essência de fé; **tomar dano é perder essência**.
+### Essência de fé e vida (a testar)
+- **Proposta atual (03/12, mais recente): essência como sobrevida.** Lumi **mantém a barra de vida**. Se tiver essência de fé, o dano vai primeiro para a essência. As habilidades gastam só essência; as mais fortes (pactos) podem gastar vida também. Evita o jogador se matar sem querer ou ficar vulnerável demais.
+- Alternativa anterior (guardada): essência como a **única** barra (tomar dano = perder essência). O Arthur lembra de a essência já ter sido a vida do jogador em algum momento.
 - É por isso que pacto rende com essência baixa e é perigoso: um erro te deixa com ~10% da vida original, e errar o golpe que ia finalizar custa caro. O risco vem de a vida estar em jogo.
 - No Milanote a essência funcionava como a alma de HK (recurso à parte da vida). O Milanote é só registro e será reescrito.
 - Consequências a resolver ao fechar o sistema: regeneração de +2/s (incompatível com essência = vida), cura (ex.: retomada), custo de habilidades como dano a si mesmo, cards que citam "vida" e "essência" separadas, pânico em essência baixa.
@@ -51,6 +52,7 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **Dúbia, lutar**: dá para vencer Solarius. Ela renasce o jogador incessantemente até ele a derrotar. Ao vencer, Lumi, que ainda tem parte da consciência (só fica totalmente inconsciente na rota genocida), deita ao lado do corpo da mãe, pede desculpas e **nunca mais sai de lá**. **Sith pega o cajado**: o desfecho do mundo é **idêntico ao da genocida**, mas Lumi mantém um pouco de consciência para se culpar pelo resto da eternidade.
 - **Imagem final da genocida**: Sith pega o cajado de Solarius e o transforma em uma caneta antes da cena fechar e o jogo acabar.
 - Só os **chefes Umbra** têm a escolha punir/libertar.
+- **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo. Não há regra geral ligada ao domínio.
 
 ### Nomes
 - **Devoção**: a energia que os devotos emanam ao crer em Solarius (antes "energia de fé", só um termo de explicação).
@@ -67,7 +69,8 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ## Em aberto
 
-- [ ] **Essência = vida:** fechar as consequências (regeneração, cura, custo de habilidade, pânico) e validar em protótipo.
+- [ ] **Essência como sobrevida:** confirmar, e fechar regeneração (+2/s do Milanote é forte para um escudo), custo de graça (ela rende com essência alta, mas gastar essência a derruba) e pânico em essência baixa.
+- [ ] **Recompensas dos chefes:** o que depende da escolha (purificar/condenar) e o que não pode depender (progressão, para não travar nenhuma rota).
 - [ ] De onde vem o **dízimo** agora que os Umbra não têm moeda: quem paga, e por que almas Illumar mortas ainda vendem graça.
 - [ ] **Regra de "às vezes"**: quais purificações dão graça e quais condenações dão pacto.
 - [ ] Papel das **almas devoradas** como moeda (com pactos como contrato) e dos **fragmentos de eco**.
