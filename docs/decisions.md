@@ -36,7 +36,9 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **Pactos como contrato**: o jogador assina um pergaminho (de Sith) e paga o preço. Não precisa de comerciante.
 
 ### Essência de fé e vida (a testar)
-- **Proposta atual (03/12, mais recente): essência como sobrevida.** Lumi **mantém a barra de vida**. Se tiver essência de fé, o dano vai primeiro para a essência. As habilidades gastam só essência; as mais fortes (pactos) podem gastar vida também. Evita o jogador se matar sem querer ou ficar vulnerável demais.
+- **Decidido (03/12): essência como sobrevida.** Lumi **mantém a barra de vida**. Se tiver essência de fé, o dano vai primeiro para a essência. As habilidades gastam essência; as mais fortes (pactos) podem gastar vida também. Evita o jogador se matar sem querer ou ficar vulnerável demais.
+- **Graça não gasta essência** (só cooldown), para não derrubar o próprio multiplicador.
+- **Regeneração estilo Halo**: a essência só volta depois de um tempo sem tomar dano nem gastar. Detalhes em `docs/design/essencia-e-vida.md`.
 - Alternativa anterior (guardada): essência como a **única** barra (tomar dano = perder essência). O Arthur lembra de a essência já ter sido a vida do jogador em algum momento.
 - É por isso que pacto rende com essência baixa e é perigoso: um erro te deixa com ~10% da vida original, e errar o golpe que ia finalizar custa caro. O risco vem de a vida estar em jogo.
 - No Milanote a essência funcionava como a alma de HK (recurso à parte da vida). O Milanote é só registro e será reescrito.
@@ -69,7 +71,8 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ## Em aberto
 
-- [ ] **Essência como sobrevida:** confirmar, e fechar regeneração (+2/s do Milanote é forte para um escudo), custo de graça (ela rende com essência alta, mas gastar essência a derruba) e pânico em essência baixa.
+- [ ] **Essência como sobrevida:** os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
+- [ ] **Escopo:** o mapa tem a densidade de chefes de HK numa área do tamanho dos Ermos Fúngicos (1 a 2 chefes principais por região, mais minichefes). Falta decidir o tamanho do jogo e o recorte do primeiro protótipo.
 - [ ] **Recompensas dos chefes:** o que depende da escolha (purificar/condenar) e o que não pode depender (progressão, para não travar nenhuma rota).
 - [ ] De onde vem o **dízimo** agora que os Umbra não têm moeda: quem paga, e por que almas Illumar mortas ainda vendem graça.
 - [ ] **Regra de "às vezes"**: quais purificações dão graça e quais condenações dão pacto.
