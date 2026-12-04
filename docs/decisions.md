@@ -3,12 +3,13 @@
 Fonte da verdade do que está **decidido**, **em aberto** e **descartado**. Lore: `docs/lore/`. Mecânicas: `docs/design/`.
 Origem do design de habilidades: Milanote antigo (prints e export `habilidades.docx` de 03/12/2026). Onde este log discordar do Milanote, vale este log.
 
-## Decidido em 03/12/2026
+## Decidido em 03/12/2026 e 04/12/2026
 
 ### Produção
 - Engine: **Unity**. Nenhum código existe ainda.
-- Repositório: GitHub (a criar). Docs e projeto no mesmo repo.
+- Repositório: https://github.com/Arthur-h871/solarius. Docs e projeto no mesmo repo.
 - Ordem: fechar um **núcleo sólido** de design antes de seguir, sem esquecer o que já existe no Milanote.
+- Time pequeno que já tem noção do tamanho do projeto: o escopo não é uma preocupação a levantar.
 
 ### Lux e domínios
 - **Lux** é o nome da magia: a regente da matéria, a força do universo. Deixa de ser nome de tipo de habilidade.
@@ -25,38 +26,39 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **Graça** (antigo tipo "lux"): a magia da **build conservadora**. Rende com essência **alta**, com multiplicadores extras para **essência perfeita**. É o espelho do pacto.
 
 ### De onde vem cada coisa
-- **Pacto = acordo, e o dono dos acordos maliciosos é Sith.** Sith fez acordos com o rei e com os Umbra; ao ver Lumi indo bem, tentou fazer acordos com ele também. Alguns acordos não eram um aperto de mão, mas o **uso de uma habilidade**. Logo, pactos vêm dos **pergaminhos** (de Sith). Também podem vir de **condenar almas Umbra** e de **lutas específicas**, que Sith coloca de propósito no caminho de Lumi.
-- **Graça**: não é vendida pelos Umbra. Vem de **ajudar/salvar determinados Umbra**, que dão uma graça ao serem salvos. Os Illumar não dão pelo único motivo de estarem **mortos**.
+- **Pacto não se compra, se desbloqueia.** O dono dos acordos maliciosos é **Sith**: ao ver Lumi indo bem, passou a oferecer acordos também a ele. Alguns acordos não eram um aperto de mão, mas o **uso de uma habilidade**. Os pactos vêm de **contratos** (pergaminhos de Sith) espalhados pelo mundo, e de **lutas específicas** que Sith coloca no caminho de Lumi.
+- **Contratos**: o jogador interage com o contrato, que **explica a habilidade e avisa que ele vai ganhar +x carma ruim**. Sith quer ao máximo que o jogador assine: "o que seria mais tentador do que de graça?".
+- **Graça**: vem de **purificar/salvar determinados Umbra** (quem entrega é o chefe) e dos **comerciantes Illumar, por dízimo**. Os Illumar não dão graça salvando-os pelo único motivo de estarem **mortos**.
 - **Não existem Umbra que negociem com Lumi**: todos foram infectados pelo acordo com Sith e viraram as bestas que iniciaram a guerra.
-- **Os Umbra não têm moeda de troca e não deveriam ter.** O estilo de vida deles é inspirado no comunismo (sem moeda nem Estado, até certo ponto). Um dos motivos do exílio era ameaçar o sistema econômico que beneficiava o rei, que demonizou o "comunismo" para enaltecer o "capitalismo" (quem controlava a mídia se beneficiava). Giovanna acreditava nesse sistema, e ele funcionou no início da sociedade.
+- **Os Umbra não têm moeda de troca e não deveriam ter.** O estilo de vida deles é inspirado no comunismo (sem moeda nem Estado, até certo ponto). Um dos motivos do exílio era ameaçar o sistema econômico que beneficiava o rei, que demonizou o "comunismo" para enaltecer o "capitalismo". Giovanna acreditava nesse sistema, e ele funcionou no início da sociedade.
 - Ideia (a confirmar): o **castelo** é descoberto tarde e oferece pactos diferentes e/ou mais fortes, para preservar o sentimento de "descobri um lugar que me dá algo foda".
 
-- **Salvar = purificar.** Purificar dá graça (às vezes); condenar dá pacto (às vezes).
-- **Comerciantes Illumar continuam vendendo graça por dízimo.**
-- **Pactos como contrato**: o jogador assina um pergaminho (de Sith) e paga o preço. Não precisa de comerciante.
-
-### Essência de fé e vida (a testar)
-- **Decidido (03/12): essência como sobrevida.** Lumi **mantém a barra de vida**. Se tiver essência de fé, o dano vai primeiro para a essência. As habilidades gastam essência; as mais fortes (pactos) podem gastar vida também. Evita o jogador se matar sem querer ou ficar vulnerável demais.
+### Essência de fé e vida
+- **Essência como sobrevida.** Lumi **mantém a barra de vida**. Se tiver essência de fé, o dano vai primeiro para a essência. As habilidades gastam essência; as mais fortes (pactos) podem gastar vida também. Evita o jogador se matar sem querer ou ficar vulnerável demais.
 - **Graça não gasta essência** (só cooldown), para não derrubar o próprio multiplicador.
 - **Regeneração estilo Halo**: a essência só volta depois de um tempo sem tomar dano nem gastar. Detalhes em `docs/design/essencia-e-vida.md`.
-- Alternativa anterior (guardada): essência como a **única** barra (tomar dano = perder essência). O Arthur lembra de a essência já ter sido a vida do jogador em algum momento.
-- É por isso que pacto rende com essência baixa e é perigoso: um erro te deixa com ~10% da vida original, e errar o golpe que ia finalizar custa caro. O risco vem de a vida estar em jogo.
-- No Milanote a essência funcionava como a alma de HK (recurso à parte da vida). O Milanote é só registro e será reescrito.
-- Consequências a resolver ao fechar o sistema: regeneração de +2/s (incompatível com essência = vida), cura (ex.: retomada), custo de habilidades como dano a si mesmo, cards que citam "vida" e "essência" separadas, pânico em essência baixa.
-- Quase nada do Milanote virou código, então reescrever é barato.
+- **Purificar dá essência.** Condenar não dá.
+- **Dízimo aumenta o máximo de essência** que o jogador consegue guardar.
+- Alternativa descartada por ora: essência como a única barra (o Arthur lembra de ela já ter sido a vida do jogador).
+- No Milanote a essência funcionava como a alma de HK. O Milanote é só registro e será reescrito.
 
-### Moedas
-- **Dízimo**: nome da moeda antes chamada "oferendas de fé". Mantido.
-
-### Carma e finais
+### Carma
 - Rotas, nomes estilizados: **herdeira** (boa), **dúbia** (neutra), **genocida** (ruim).
+- **Carma só se consegue no reino Umbra.** No reino Illumar os inimigos são **maquinários** (sem alma).
+- **Escolha punir/libertar em todo Umbra**, em quatro degraus: **inimigo comum → minichefe → subchefe → chefe**. Quanto maior o degrau, **mais carma** (positivo ou negativo) e **mais dízimo**.
+- Inimigos comuns (também Umbra) **não obrigam** a escolha. Ao morrer, soltam uma **alma**: **atacá-la condena**; **interagir com a ferramenta de purificar** (estilo ferrão dos sonhos de HK) **purifica**. Minichefes, subchefes e chefes também podem ser purificados ou condenados.
+- **A ferramenta é obtida bem no começo**, antes da área Umbra. Antes dela não há o que purificar: só existem maquinários, e **só se purifica alma**, que só sobrou na área Umbra.
+- **Misericórdia dá trabalho**: purificar exige uma ação extra, condenar é atacar.
+- **Inimigos reaparecem** sempre que o jogador sai e entra de uma área, mas **só dão carma na primeira vez** que aquele inimigo morre.
+- **Purificar**: dá **carma bom**, **dízimo** e **essência**. **Condenar**: dá **carma ruim**, e só isso.
+- **Dízimo cai sempre ao derrotar um chefe Umbra**: purificar dá **mais**, condenar dá **menos**.
+- **Dízimo se gasta nos dois reinos.**
+- **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo.
+
+### Finais
 - **4 finais, 3 rotas.** Na dúbia o jogador escolhe lutar contra Solarius ou pedir perdão.
 - **Dúbia, lutar**: dá para vencer Solarius. Ela renasce o jogador incessantemente até ele a derrotar. Ao vencer, Lumi, que ainda tem parte da consciência (só fica totalmente inconsciente na rota genocida), deita ao lado do corpo da mãe, pede desculpas e **nunca mais sai de lá**. **Sith pega o cajado**: o desfecho do mundo é **idêntico ao da genocida**, mas Lumi mantém um pouco de consciência para se culpar pelo resto da eternidade.
 - **Imagem final da genocida**: Sith pega o cajado de Solarius e o transforma em uma caneta antes da cena fechar e o jogo acabar.
-- **Escolha punir/libertar em todo Umbra**, em quatro degraus: **inimigo comum → minichefe → subchefe → chefe**. Quanto maior o degrau, **mais carma** (positivo ou negativo) e **mais dízimo**, como o dinheiro que cai em jogos de ação.
-- Inimigos comuns (também Umbra) **não obrigam** a escolha. Ao morrer, soltam uma **alma**: **atacá-la condena**; **interagir com uma ferramenta específica purifica** (estilo ferrão dos sonhos de HK). Minichefes, subchefes e chefes também podem ser purificados ou condenados.
-- Time pequeno que já tem noção do tamanho do projeto: o escopo não é uma preocupação a levantar.
-- **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo. Não há regra geral ligada ao domínio.
 
 ### Mapa (em arrumação)
 - Estilo Hollow Knight, com densidade de chefes parecida (cerca de 1 a 2 chefes principais por região, mais minichefes).
@@ -67,11 +69,13 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 ### Nomes
 - **Devoção**: a energia que os devotos emanam ao crer em Solarius (antes "energia de fé", só um termo de explicação).
 - **Essência de fé**: continua.
+- **Dízimo**: a moeda (antes "oferendas de fé").
 
 ## Descartado
 - **Os pecados**: 3 entidades da versão antiga que trancavam Solarius e protegiam os cristais do feitiço. Com Sith, a "besta que protege" virou "estrategista mentiroso que protege". O trecho do Milanote "boss que não seja maquinário ou pecado" é resquício.
 - **Cristais** na barra de vida.
-- **Covil periférico** como lugar onde os Umbra vendem pactos (contradiz a origem em Sith e o princípio abaixo).
+- **Covil periférico** como lugar onde os Umbra vendem pactos.
+- **Almas devoradas** como moeda e condenar como fonte de pacto.
 
 ## Princípios de design (do Arthur)
 - Quanto mais antiga a versão do Solarius, menos culpados os Illumar. A versão atual cobre intolerância religiosa, então **a religião Illumar não pode parecer superior em nenhuma hipótese**. Decisões antigas do Milanote passam por esse filtro.
@@ -79,14 +83,15 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ## Em aberto
 
-- [ ] **Essência como sobrevida:** os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
-- [ ] **Farm de carma:** o que impede o jogador de matar de novo os mesmos inimigos que renascem e subir o carma sem limite.
-- [ ] **Ferramenta de purificar:** quando é obtida, quanto tempo a alma fica no chão, se custa algo ou devolve algo (ideia: devolver essência).
+- [ ] **Condenar só dá carma ruim**: o que faz o jogador condenar além da pressa? Purificar dá essência, dízimo e carma bom.
+- [ ] **Contratos no reino Illumar** (ex.: castelo) dão carma ruim? Isso contradiz "carma só no reino Umbra".
+- [ ] **Onde se gasta dízimo no reino Umbra**, já que os Umbra não têm moeda e todos estão infectados.
+- [ ] **Almas de inimigos que reaparecem**: dão dízimo e essência de novo (só o carma é limitado à primeira vez)?
+- [ ] **Condenar um chefe**: dízimo menor (decidido) mas também 0 de essência? Confirmar.
 - [ ] **Carma como um número só** (bom − ruim) ou dois contadores, e onde ficam os limites das 3 rotas.
-- [ ] **Moedas por escolha:** purificar dá dízimo e condenar dá almas devoradas? (leitura atual, a confirmar)
-- [ ] Ordem em que se percorrem as duas seções e o que o carma trava em cada uma.
-- [ ] **Recompensas dos chefes:** o que depende da escolha (purificar/condenar) e o que não pode depender (progressão, para não travar nenhuma rota).
-- [ ] De onde vem o **dízimo** agora que os Umbra não têm moeda: quem paga, e por que almas Illumar mortas ainda vendem graça.
-- [ ] **Regra de "às vezes"**: quais purificações dão graça e quais condenações dão pacto.
-- [ ] Papel das **almas devoradas** como moeda (com pactos como contrato) e dos **fragmentos de eco**.
-- [ ] Pendências da bíblia (seção Pendências) seguem valendo.
+- [ ] Quanto tempo a alma fica no chão e quanto custa em tempo a purificação.
+- [ ] **Essência como sobrevida**: os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
+- [ ] **Recompensas dos chefes**: o que pode depender da escolha e o que não pode (progressão não pode travar nenhuma rota).
+- [ ] Ordem em que se percorrem as duas seções.
+- [ ] Papel dos **fragmentos de eco** (almas amnésicas).
+- [ ] Pendências da bíblia (seção Pendências) seguem valendo. A de "origem da fé durante o jogo" ficou **resolvida**: purificar dá essência e dízimo.
