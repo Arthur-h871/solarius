@@ -53,13 +53,16 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **4 finais, 3 rotas.** Na dúbia o jogador escolhe lutar contra Solarius ou pedir perdão.
 - **Dúbia, lutar**: dá para vencer Solarius. Ela renasce o jogador incessantemente até ele a derrotar. Ao vencer, Lumi, que ainda tem parte da consciência (só fica totalmente inconsciente na rota genocida), deita ao lado do corpo da mãe, pede desculpas e **nunca mais sai de lá**. **Sith pega o cajado**: o desfecho do mundo é **idêntico ao da genocida**, mas Lumi mantém um pouco de consciência para se culpar pelo resto da eternidade.
 - **Imagem final da genocida**: Sith pega o cajado de Solarius e o transforma em uma caneta antes da cena fechar e o jogo acabar.
-- Só os **chefes Umbra** têm a escolha punir/libertar.
+- **Escolha punir/libertar em todo Umbra**, em quatro degraus: **inimigo comum → minichefe → subchefe → chefe**. Quanto maior o degrau, **mais carma** (positivo ou negativo) e **mais dízimo**, como o dinheiro que cai em jogos de ação.
+- Inimigos comuns (também Umbra) **não obrigam** a escolha. Ao morrer, soltam uma **alma**: **atacá-la condena**; **interagir com uma ferramenta específica purifica** (estilo ferrão dos sonhos de HK). Minichefes, subchefes e chefes também podem ser purificados ou condenados.
+- Time pequeno que já tem noção do tamanho do projeto: o escopo não é uma preocupação a levantar.
 - **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo. Não há regra geral ligada ao domínio.
 
 ### Mapa (em arrumação)
 - Estilo Hollow Knight, com densidade de chefes parecida (cerca de 1 a 2 chefes principais por região, mais minichefes).
 - O mapa se divide em **duas seções quase iguais**: **Umbra** e **Illumar**, a Umbra **levemente menor**.
 - A seção Umbra tem áreas próprias, o equivalente a **4 ou 5 áreas de HK**: em tamanho, algo como Caminho Verde + Jardins da Rainha + Ninho Profundo + Cânion da Névoa.
+- **Cada seção tem um chefe principal** (o ancião do domínio dela) **mais subchefes e minichefes**. Ideia que o Arthur gostou: as áreas Umbra seguem a bíblia (as 3 fontes, a cidade, a fonte maior).
 
 ### Nomes
 - **Devoção**: a energia que os devotos emanam ao crer em Solarius (antes "energia de fé", só um termo de explicação).
@@ -77,8 +80,11 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 ## Em aberto
 
 - [ ] **Essência como sobrevida:** os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
-- [ ] **Escopo:** com duas seções de ~4-5 áreas cada, o jogo passa de ~9 áreas de HK (HK tem ~15). Falta decidir o recorte do primeiro protótipo e quem constrói.
-- [ ] **Quantas escolhas de purificar/condenar** o jogador faz no total (define se as 3 rotas se separam bem) e a ordem em que se percorrem as duas seções.
+- [ ] **Farm de carma:** o que impede o jogador de matar de novo os mesmos inimigos que renascem e subir o carma sem limite.
+- [ ] **Ferramenta de purificar:** quando é obtida, quanto tempo a alma fica no chão, se custa algo ou devolve algo (ideia: devolver essência).
+- [ ] **Carma como um número só** (bom − ruim) ou dois contadores, e onde ficam os limites das 3 rotas.
+- [ ] **Moedas por escolha:** purificar dá dízimo e condenar dá almas devoradas? (leitura atual, a confirmar)
+- [ ] Ordem em que se percorrem as duas seções e o que o carma trava em cada uma.
 - [ ] **Recompensas dos chefes:** o que depende da escolha (purificar/condenar) e o que não pode depender (progressão, para não travar nenhuma rota).
 - [ ] De onde vem o **dízimo** agora que os Umbra não têm moeda: quem paga, e por que almas Illumar mortas ainda vendem graça.
 - [ ] **Regra de "às vezes"**: quais purificações dão graça e quais condenações dão pacto.
