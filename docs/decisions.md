@@ -56,6 +56,11 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - Só os **chefes Umbra** têm a escolha punir/libertar.
 - **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo. Não há regra geral ligada ao domínio.
 
+### Mapa (em arrumação)
+- Estilo Hollow Knight, com densidade de chefes parecida (cerca de 1 a 2 chefes principais por região, mais minichefes).
+- O mapa se divide em **duas seções quase iguais**: **Umbra** e **Illumar**, a Umbra **levemente menor**.
+- A seção Umbra tem áreas próprias, o equivalente a **4 ou 5 áreas de HK**: em tamanho, algo como Caminho Verde + Jardins da Rainha + Ninho Profundo + Cânion da Névoa.
+
 ### Nomes
 - **Devoção**: a energia que os devotos emanam ao crer em Solarius (antes "energia de fé", só um termo de explicação).
 - **Essência de fé**: continua.
@@ -72,7 +77,8 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 ## Em aberto
 
 - [ ] **Essência como sobrevida:** os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
-- [ ] **Escopo:** o mapa tem a densidade de chefes de HK numa área do tamanho dos Ermos Fúngicos (1 a 2 chefes principais por região, mais minichefes). Falta decidir o tamanho do jogo e o recorte do primeiro protótipo.
+- [ ] **Escopo:** com duas seções de ~4-5 áreas cada, o jogo passa de ~9 áreas de HK (HK tem ~15). Falta decidir o recorte do primeiro protótipo e quem constrói.
+- [ ] **Quantas escolhas de purificar/condenar** o jogador faz no total (define se as 3 rotas se separam bem) e a ordem em que se percorrem as duas seções.
 - [ ] **Recompensas dos chefes:** o que depende da escolha (purificar/condenar) e o que não pode depender (progressão, para não travar nenhuma rota).
 - [ ] De onde vem o **dízimo** agora que os Umbra não têm moeda: quem paga, e por que almas Illumar mortas ainda vendem graça.
 - [ ] **Regra de "às vezes"**: quais purificações dão graça e quais condenações dão pacto.
