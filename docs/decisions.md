@@ -27,7 +27,7 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ### De onde vem cada coisa
 - **Pacto não se compra, se desbloqueia.** O dono dos acordos maliciosos é **Sith**: ao ver Lumi indo bem, passou a oferecer acordos também a ele. Alguns acordos não eram um aperto de mão, mas o **uso de uma habilidade**. Os pactos vêm de **contratos** (pergaminhos de Sith) espalhados pelo mundo, e de **lutas específicas** que Sith coloca no caminho de Lumi.
-- **Contratos**: o jogador interage com o contrato, que **explica a habilidade** e **exige X de carma ruim**, sem se importar com o carma bom. Sith quer ao máximo que o jogador assine: "o que seria mais tentador do que de graça?".
+- **Contratos**: o jogador interage com o contrato, que **explica a habilidade** e **avisa que ele vai ganhar +x carma ruim**. Sith quer ao máximo que o jogador assine: "o que seria mais tentador do que de graça?".
 - **Graça**: vem de **purificar/salvar determinados Umbra** (quem entrega é o chefe) e dos **comerciantes Illumar, por dízimo**. Os Illumar não dão graça salvando-os pelo único motivo de estarem **mortos**.
 - **Não existem Umbra que negociem com Lumi**: todos foram infectados pelo acordo com Sith e viraram as bestas que iniciaram a guerra.
 - **Os Umbra não têm moeda de troca e não deveriam ter.** O estilo de vida deles é inspirado no comunismo (sem moeda nem Estado, até certo ponto). Um dos motivos do exílio era ameaçar o sistema econômico que beneficiava o rei, que demonizou o "comunismo" para enaltecer o "capitalismo". Giovanna acreditava nesse sistema, e ele funcionou no início da sociedade.
@@ -37,14 +37,15 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **Essência como sobrevida.** Lumi **mantém a barra de vida**. Se tiver essência de fé, o dano vai primeiro para a essência. As habilidades gastam essência; as mais fortes (pactos) podem gastar vida também. Evita o jogador se matar sem querer ou ficar vulnerável demais.
 - **Graça não gasta essência** (só cooldown), para não derrubar o próprio multiplicador.
 - **Regeneração estilo Halo**: a essência só volta depois de um tempo sem tomar dano nem gastar. Detalhes em `docs/design/essencia-e-vida.md`.
-- **Essência é como a alma de HK**, com a diferença de servir de sobrevida. Não há motivo narrativo: ganha-se essência **por ter derrotado um inimigo**, como em HK. **Purificar dá bastante; condenar dá pouquíssima.**
+- **Essência é parecida com a alma de HK** (o recurso das magias), mas serve de sobrevida e **vem de matar, não de golpear**: **golpear não dá essência; derrotar um inimigo dá**. Não há motivo narrativo para isso. **Purificar dá bastante; condenar dá pouquíssima.** Além disso, regenera estilo Halo.
+- **O combate é focado nas magias**, por isso existem as magias base (gastam pouca ou quase nenhuma essência). Um jogador poderia, em teoria, zerar o jogo sem dar um golpe com a arma.
 - **Dízimo aumenta o máximo de essência** que o jogador consegue guardar.
 - Alternativa descartada por ora: essência como a única barra (o Arthur lembra de ela já ter sido a vida do jogador).
 - No Milanote a essência funcionava como a alma de HK. O Milanote é só registro e será reescrito.
 
 ### Carma
 - Rotas, nomes estilizados: **herdeira** (boa), **dúbia** (neutra), **genocida** (ruim).
-- **A forma convencional de conseguir carma só existe no reino Umbra** (as almas). No reino Illumar os inimigos são **maquinários** (sem alma). **Contratos** não se importam com o lugar onde estão e **exigem carma ruim** (ver "Dois medidores").
+- **A forma convencional de conseguir carma só existe no reino Umbra** (as almas). No reino Illumar os inimigos são **maquinários** (sem alma). **Contratos** não se importam com o lugar onde estão e **só dão carma ruim** (ver "Dois medidores").
 - **Escolha punir/libertar em todo Umbra**, em quatro degraus: **inimigo comum → minichefe → subchefe → chefe**. Quanto maior o degrau, **mais carma** (positivo ou negativo) e **mais dízimo**.
 - Inimigos comuns (também Umbra) **não obrigam** a escolha. Ao morrer, soltam uma **alma**: **atacá-la condena**; **interagir com a ferramenta de purificar** (estilo ferrão dos sonhos de HK) **purifica**. Minichefes, subchefes e chefes também podem ser purificados ou condenados.
 - **A ferramenta é obtida bem no começo**, antes da área Umbra. Antes dela não há o que purificar: só existem maquinários, e **só se purifica alma**, que só sobrou na área Umbra.
@@ -57,12 +58,14 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 - **Um interfere no outro**: **2 pontos de carma ruim anulam 1 de carma bom**, e vice-versa. Ter 50 de cada equivale a ter 25 de cada.
 - Se o jogador pegar **todo o carma que o mundo oferece, de forma dividida**, termina com metade de cada barra, o que na prática é quase nada.
 - **Graça** rende com **carma bom alto e carma ruim baixo**. **Pacto** é o oposto.
-- **Contratos exigem X carma ruim**, sem se importar com o carma bom.
-- **Reino Umbra não tem moeda**: habilidades de lá exigem **carma bom** para serem desbloqueadas.
+- **Contratos só dão carma ruim.**
+- **Requisitos de carma**: alguns contam o valor **bruto**, outros o **relativo** (depois do cancelamento 2 por 1).
+- **Reino Umbra não tem moeda**: habilidades de lá **exigem carma bom** para serem desbloqueadas. O dízimo ali é **oferenda** e funciona como **multiplicador do carma bom**: com 20 de carma bom e 100 de dízimo, se 100 de dízimo derem +10%, o jogador pode pegar uma habilidade que pede 22.
+- **Reino Illumar**: a habilidade **não pede carma**, só cobra o dízimo.
 - **Dízimo cai sempre ao derrotar um chefe Umbra**: purificar dá **mais**, condenar dá **menos**.
 - **Dízimo se gasta nos dois reinos, e cada reino vende coisas diferentes.**
   - **Reino Illumar: altares.** O dízimo compra **habilidades**.
-  - **Reino Umbra: rodas de oração.** A cultura Umbra não tem altares: eles sentavam em roda, com velas e oferendas, e oravam ali. Lumi deixa o dízimo no **pote de oferendas** e acessa um **painel de trocas**. Como eles não têm moeda, as habilidades de lá **exigem carma bom**, não dízimo.
+  - **Reino Umbra: rodas de oração.** A cultura Umbra não tem altares: eles sentavam em roda, com velas e oferendas, e oravam ali. Lumi deixa o dízimo no **pote de oferendas** e acessa um **painel de trocas**. Como eles não têm moeda, as habilidades de lá **exigem carma bom**, e o dízimo ali é **oferenda** que multiplica o carma bom.
   - **Conforme o jogador purifica almas Umbra, vê cada vez mais almas participando das rodas de oração com ele, e pode interagir com elas.** Elas falam, dão lore, algumas dão itens ou dicas. **A maioria apenas lamenta.**
 - **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo.
 
@@ -94,10 +97,10 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ## Em aberto
 
-- [ ] **Contratos**: só **exigem** X de carma ruim, ou também **dão** carma ruim ao serem assinados (decisão anterior)? Os requisitos (contrato: X ruim; roda de oração: X bom) olham o valor **bruto** ou o **efetivo**, depois do cancelamento 2 por 1?
-- [ ] **Limites das 3 rotas** sobre os medidores (bruto ou efetivo).
-- [ ] **Como a essência é ganha**: por acertar golpes (como a alma de HK), por derrotar inimigos, ou regenerando sozinha (estilo Halo, decidido antes)? Hoje o log tem os três.
-- [ ] O que o **painel de trocas** das rodas de oração vende além de habilidades, e **para que serve o dízimo no Umbra** se as habilidades exigem carma (ideia: aumentar o máximo de essência).
+- [ ] **Dízimo como multiplicador no Umbra**: o dízimo oferecido é **consumido** ou fica no pote? Há um **teto** para o multiplicador (dízimo é infinito por farm, então sem teto qualquer requisito de carma pode ser comprado)? Vale só para desbloquear, ou também para a força da graça e a rota?
+- [ ] **Quais requisitos contam bruto e quais relativo**, e os **limites das 3 rotas** (sobre bruto ou relativo).
+- [ ] **Chefes e essência**: golpear não dá essência e matar dá; durante uma luta de chefe só o Halo repõe (o Halo pausa ao gastar ou levar dano). Confirmar que a essência numa luta de chefe é um orçamento fixo.
+- [ ] O que o **painel de trocas** das rodas de oração vende além de habilidades.
 - [ ] Quanto tempo a alma fica no chão e quanto custa em tempo a purificação.
 - [ ] **Essência como sobrevida**: os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
 - [ ] **Recompensas dos chefes**: o que pode depender da escolha e o que não pode (progressão não pode travar nenhuma rota).
