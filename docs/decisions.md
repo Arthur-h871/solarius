@@ -44,15 +44,18 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ### Carma
 - Rotas, nomes estilizados: **herdeira** (boa), **dúbia** (neutra), **genocida** (ruim).
-- **Carma só se consegue no reino Umbra.** No reino Illumar os inimigos são **maquinários** (sem alma).
+- **A forma convencional de conseguir carma só existe no reino Umbra** (as almas). No reino Illumar os inimigos são **maquinários** (sem alma). **Contratos dão carma ruim em qualquer lugar**, sem se importar com onde estão.
 - **Escolha punir/libertar em todo Umbra**, em quatro degraus: **inimigo comum → minichefe → subchefe → chefe**. Quanto maior o degrau, **mais carma** (positivo ou negativo) e **mais dízimo**.
 - Inimigos comuns (também Umbra) **não obrigam** a escolha. Ao morrer, soltam uma **alma**: **atacá-la condena**; **interagir com a ferramenta de purificar** (estilo ferrão dos sonhos de HK) **purifica**. Minichefes, subchefes e chefes também podem ser purificados ou condenados.
 - **A ferramenta é obtida bem no começo**, antes da área Umbra. Antes dela não há o que purificar: só existem maquinários, e **só se purifica alma**, que só sobrou na área Umbra.
 - **Misericórdia dá trabalho**: purificar exige uma ação extra, condenar é atacar.
-- **Inimigos reaparecem** sempre que o jogador sai e entra de uma área, mas **só dão carma na primeira vez** que aquele inimigo morre.
+- **Inimigos reaparecem** sempre que o jogador sai e entra de uma área, mas **só dão carma na primeira vez** que aquele inimigo morre. **Só o carma é limitado**: as almas, o dízimo e a essência continuam sendo dados sempre, como a alma e o geo em HK.
 - **Purificar**: dá **carma bom**, **dízimo** e **essência**. **Condenar**: dá **carma ruim**, e só isso.
 - **Dízimo cai sempre ao derrotar um chefe Umbra**: purificar dá **mais**, condenar dá **menos**.
 - **Dízimo se gasta nos dois reinos.**
+  - **Reino Umbra: rodas de oração.** A cultura Umbra não tem altares: eles sentavam em roda, com velas e oferendas, e oravam ali. Lumi deixa o dízimo no **pote de oferendas** e acessa um **painel de trocas**.
+  - **Reino Illumar: altares.** O mesmo funcionamento, com design diferente.
+  - **Conforme o jogador purifica almas Umbra, vê cada vez mais almas participando das rodas de oração com ele, e pode interagir com elas.**
 - **O que cada chefe dá é definido só pelo chefe.** Todo chefe, ao ser purificado ou condenado, entrega algo: um item, abre um caminho ou dá uma habilidade, como em qualquer outro jogo.
 
 ### Finais
@@ -83,12 +86,10 @@ Origem do design de habilidades: Milanote antigo (prints e export `habilidades.d
 
 ## Em aberto
 
-- [ ] **Condenar só dá carma ruim**: o que faz o jogador condenar além da pressa? Purificar dá essência, dízimo e carma bom.
-- [ ] **Contratos no reino Illumar** (ex.: castelo) dão carma ruim? Isso contradiz "carma só no reino Umbra".
-- [ ] **Onde se gasta dízimo no reino Umbra**, já que os Umbra não têm moeda e todos estão infectados.
-- [ ] **Almas de inimigos que reaparecem**: dão dízimo e essência de novo (só o carma é limitado à primeira vez)?
+- [ ] **Condenar deve ajudar nos contratos**, sem moeda (iria contra Sith) e sem travar o jogador de carma bom. Proposta em avaliação: **dois contadores** (carma bom e carma ruim). O carma bom reforça a graça e o carma ruim reforça o pacto. A rota é decidida pelo **saldo** (bom − ruim). O limite de "maximizar os dois" vem do fato de que cada alma só dá carma uma vez (reserva finita) e de a essência alta e a baixa se oporem.
+- [ ] Limites de saldo das 3 rotas, e se os contratos (que dão carma ruim sem gastar uma alma) entram no cálculo.
+- [ ] O que o **painel de trocas** das rodas de oração oferece, e o que as almas purificadas fazem quando o jogador interage com elas.
 - [ ] **Condenar um chefe**: dízimo menor (decidido) mas também 0 de essência? Confirmar.
-- [ ] **Carma como um número só** (bom − ruim) ou dois contadores, e onde ficam os limites das 3 rotas.
 - [ ] Quanto tempo a alma fica no chão e quanto custa em tempo a purificação.
 - [ ] **Essência como sobrevida**: os detalhes em aberto estão em `docs/design/essencia-e-vida.md`.
 - [ ] **Recompensas dos chefes**: o que pode depender da escolha e o que não pode (progressão não pode travar nenhuma rota).
